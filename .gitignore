@@ -34,3 +34,4 @@ test-results/
 .idea/
 .vscode/
 *.swp
+.kilo
