@@ -285,8 +285,8 @@ the reusable release checklist.
 - The [headless CLI guide](docs/CLI-GUIDE.md) covers automation, stable JSON results, dry-runs and deterministic recipes.
 - The [private collection guide](docs/COLLECTION-GUIDE.md) covers web and Linux
   desktop indexing, stale revisions, reports, backups and privacy boundaries.
-- The [cheat-candidate analysis guide](docs/CHEAT-ANALYSIS-GUIDE.md) covers BASIC and machine-code evidence, confidence, online references and safe emulator verification.
-- The [release checklist](docs/RELEASE-CHECKLIST.md) defines the generated-media, fault-injection, benchmark, browser and real-hardware gates.
+- The [cheat-candidate analysis guide](docs/CHEAT-CANDIDATES.md) covers BASIC and machine-code evidence, confidence, online references and safe emulator verification.
+- The [release checklist](docs/RELEASE-GATE.md) defines the generated-media, fault-injection, benchmark, browser and real-hardware gates.
 - [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md),
   [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SUPPORT.md](SUPPORT.md) define
   how repository work and reports are handled.
@@ -693,7 +693,7 @@ as an unexplained zero-result scan. It explains the evidence and the risk, then
 recommends an emulator watchpoint or control-flow check. Optional online title identification and configured
 specialist searches can locate published research, but never modify the image
 or claim that similarly named software has identical bytes. See the
-[cheat-candidate analysis guide](docs/CHEAT-ANALYSIS-GUIDE.md).
+[cheat-candidate analysis guide](docs/CHEAT-CANDIDATES.md).
 
 For a machine-code candidate with an exact file offset, select the result and
 choose **Prepare guarded patch**. The patch builder requires the watched

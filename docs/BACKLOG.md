@@ -2,7 +2,7 @@
 
 This product backlog was established after the `1.0.0-rc.1` feature review and
 reviewed again against `1.0.0-rc.2` on 17 August 2026. It is separate from the
-[release checklist](RELEASE-CHECKLIST.md): the checklist is a repeatable
+[release checklist](RELEASE-GATE.md): the checklist is a repeatable
 validation gate, while this page records product work that is not finished.
 
 Items are split so completed work can be checked without hiding the remaining

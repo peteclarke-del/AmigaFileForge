@@ -53,7 +53,7 @@ physical hardware. A change that affects FFS maps and directories, OFS
 catalogues, HDF menus, FastFileSystem, Hardfile geometry, Tube coexistence, loader
 conversion, physical disk writing or emulator firmware remains a hardware-test
 candidate until the applicable checks in
-`docs/RELEASE-CHECKLIST.md` pass.
+`docs/RELEASE-GATE.md` pass.
 
 An image accepted by another tool is useful evidence, but it is not sufficient
 on its own. A format claim should identify the geometry, filing-system variant,
@@ -77,7 +77,7 @@ must match the reviewed source.
 
 A release candidate may retain named hardware gates, but it must not be
 described as validated for those targets. The release process follows
-`docs/RELEASE-CHECKLIST.md`. Signing policy and redistribution rights must be
+`docs/RELEASE-GATE.md`. Signing policy and redistribution rights must be
 settled before publishing signed native or container artifacts.
 
 Repository protection, required checks, private vulnerability reporting and

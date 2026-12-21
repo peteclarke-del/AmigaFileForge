@@ -389,7 +389,7 @@ Purpose and confidence filters help separate lives, energy, ammunition, timer,
 score and collision evidence from generic counters or memory writes. Optional
 internet title identification uses the existing bounded metadata lookup.
 Specialist browser searches come from `app/cheat_sources.json` and open only
-when selected. See the [cheat analysis guide](CHEAT-ANALYSIS-GUIDE.md) for the
+when selected. See the [cheat analysis guide](CHEAT-CANDIDATES.md) for the
 safe checkpoint, watchpoint and hardware-test workflow.
 
 Selecting a machine-code result with a proven file offset enables **Prepare

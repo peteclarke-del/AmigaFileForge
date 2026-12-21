@@ -480,4 +480,4 @@ different port. Browser identity and server-side session bytes are both needed.
 
 After modifying build or dependency files, test at least one clean native build
 and rely on CI for all three supported Linux architectures. The full release
-gate is in [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md).
+gate is in [RELEASE-GATE.md](RELEASE-GATE.md).
