@@ -124,15 +124,15 @@ megabytes and means nothing has to be fetched from the disc later.
 
 ### What is checked first
 
-- **The disc.** It is identified by the volume name Commodore wrote,
+- The disc. It is identified by the volume name Commodore wrote,
   `AmigaOS3.5` or `AmigaOS3.9`, and confirmed by its system trees. A disc whose
   name has been changed is recognised by those trees. A disc that lacks a tree
   the release cannot do without is refused, and the tree is named.
-- **The processor.** Both releases need a 68020 or better. An A1200, A3000,
+- The processor. Both releases need a 68020 or better. An A1200, A3000,
   A4000 or CD32 qualifies on its own, and so does any machine carrying a
   68020, 68030, 68040 or 68060 accelerator, or a PiStorm. A stock A500 or A600
   cannot run either release, and is told so before anything is written.
-- **The drive.** A partition has to be open, and it has to have room. It does
+- The drive. A partition has to be open, and it has to have room. It does
   not need a system on it.
 
 The dialog then lists what will be installed, layer by layer, with where each
