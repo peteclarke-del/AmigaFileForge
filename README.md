@@ -184,7 +184,7 @@ explicit about which parts cannot be automated.
 
 These are stated here rather than discovered later:
 
-- **DiskMasher writing.** A DMS track can be replaced only at its exact
+- DiskMasher writing. A DMS track can be replaced only at its exact
   length, and only when it is stored uncompressed; same-length member edits are
   the only edit an archive's own size fields can survive. Reading is complete:
   `NOCOMP`, `SIMPLE`, `QUICK`, `MEDIUM`, `DEEP`, `HEAVY1` and `HEAVY2` are all
@@ -192,7 +192,7 @@ These are stated here rather than discovered later:
   decoders and track checksums are pinned byte-for-byte to the public-domain
   xDMS 1.3 reference. Banner and FILE_ID.DIZ pseudo-tracks are not written to
   the rebuilt ADF, and high-density archives rebuild at 22 sectors a track.
-- **Large drives.** A drive can be up to 2 TB. Partitions are added, removed,
+- Large drives. A drive can be up to 2 TB. Partitions are added, removed,
   reformatted and renamed, but not moved or resized. A drive whose partition
   table carries a bad-block list or drive initialisation code is read and not
   rewritten. Writing to a card, preparing one in place and saving an image
@@ -204,28 +204,28 @@ These are stated here rather than discovered later:
   for a 128 GB drive. The New Image dialog says so when a drive of 2 GB or
   more is being laid out, and saving one asks first, with the time it will
   take, so the save can be cancelled before it starts.
-- **Other filing systems.** `SFS\2` partitions, and partitions for systems other
+- Other filing systems. `SFS\2` partitions, and partitions for systems other
   than AmigaOS such as CrossDOS or UNIX, are named in the partition list but
   cannot be opened. No Smart File System handler is shipped, so a drive with
   SFS partitions is created once you have supplied one. Long-filename volumes (`DOS\6`, `DOS\7`) are read and
   written to the layout amitools documents; no real AmigaOS 3.2 FastFileSystem
   has yet checked a volume written here.
-- **AmigaOS disks.** No Workbench, Extras, Fonts or Locale disk is shipped or
+- AmigaOS disks. No Workbench, Extras, Fonts or Locale disk is shipped or
   downloaded, and none can be: AmigaOS is not free to redistribute. Installing
   Workbench needs the disk images of the release you own.
-- **WHDLoad slaves.** WHDLoad itself is installed for you from its author's
+- WHDLoad slaves. WHDLoad itself is installed for you from its author's
   site. The per-title slave is not, and cannot be: `whdload.de` refuses its
   game index to anything that is not a browser session, and Aminet carries no
   slaves. Supply one yourself, bare or still inside its archive; an install
   without one is reported as incomplete rather than presented as finished.
-- **IPF images.** Read when the SPS decoder library (`libcapsimage`) is
+- IPF images. Read when the SPS decoder library (`libcapsimage`) is
   installed, and refused with a plain explanation when it is not. That library
   is source-available under a non-commercial licence, so it is not bundled;
   [docs/IPF-GUIDE.md](docs/IPF-GUIDE.md) covers building it, where the
   workbench looks for it, and what an IPF can and cannot become.
-- **Firmware.** No Kickstart ROM is shipped or downloaded. The emulator
+- Firmware. No Kickstart ROM is shipped or downloaded. The emulator
   hand-off needs one you supply.
-- **Online Library sources.** Every source has been run against the live site.
+- Online Library sources. Every source has been run against the live site.
   Aminet, OS4Depot and itch.io search and download; an Aminet and an OS4Depot
   archive were both fetched whole and checked for a valid LHA header. Lemon
   Amiga searches and is parsed correctly, but it is a reference database of
@@ -243,10 +243,10 @@ These are stated here rather than discovered later:
   A source that returns nothing is worth checking in **Library → Sources**
   before assuming it is broken: an archive can change its search form, and
   the shipped options describe the form as it was.
-- **HFE creation.** Creating or converting an HFE needs the HxC converter,
+- HFE creation. Creating or converting an HFE needs the HxC converter,
   which the Docker image builds. A bare checkout reports it as unavailable
   rather than writing an unverified image.
-- **The shipped ROM identity catalogue is empty.** A ROM identity is keyed by
+- The shipped ROM identity catalogue is empty. A ROM identity is keyed by
   the exact SHA-256 of an image, so an entry only means anything once someone
   has hashed a ROM they hold. Add your own in **ROM Workbench → Identity**.
 
