@@ -70,9 +70,9 @@ A matched HDA and GEO pair becomes:
 
 ```text
 SD-CARD/
-└── Hardfile0/
-    ├── scsi0.hda
-    └── scsi0.geo
+    Hardfile0/
+        scsi0.hda
+        scsi0.geo
 ```
 
 The disposable HDA copy is normalised to the GEO geometry, its directory block
