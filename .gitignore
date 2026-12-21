@@ -34,6 +34,3 @@ test-results/
 .idea/
 .vscode/
 *.swp
-.agents
-.codex
-.kilo
