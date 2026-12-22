@@ -49,7 +49,7 @@ depending on it.
 Opening, creating and saving the HFE itself uses the HxCFloppyEmulator
 command-line converter (`hxcfe`) bundled with Amiga File Forge. That conversion
 stage is separate from the optional Greaseweazle hardware write. See the
-[HFE, SCP and HxCFE guide](HFE-HXC-GUIDE.md) for the supported track-container
+[HFE, SCP and HxCFE guide](hfe-hxc.md) for the supported track-container
 workflow and its byte-comparison save check.
 
 ## Using a real floppy controller

@@ -9,7 +9,7 @@ Decoding one needs the SPS decoder library (``libcapsimage``). That library is
 source-available under a non-commercial licence and is not ours to ship, so
 nothing here bundles it: the workbench looks for it at run time and, when it is
 absent, says so plainly instead of failing in an obscure way. Installing it is
-documented in ``docs/IPF-GUIDE.md``.
+documented in ``docs/ipf.md``.
 
 What the library returns is a track's MFM bit cells, not its files. Turning
 those into an ADF is done here, in the ordinary Amiga way: find each sector's
@@ -164,7 +164,7 @@ def unavailable_message() -> str:
         "Reading an IPF capture needs the SPS decoder library, which is not "
         "ours to distribute and is not installed here. Build libcapsimage and "
         f"put it in {Path.home() / '.config' / 'amiga-file-forge' / 'lib'}, or "
-        f"set {ENVIRONMENT_VARIABLE} to its path. docs/IPF-GUIDE.md has the steps."
+        f"set {ENVIRONMENT_VARIABLE} to its path. docs/ipf.md has the steps."
     )
 
 

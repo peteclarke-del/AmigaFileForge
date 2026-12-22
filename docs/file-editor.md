@@ -45,7 +45,7 @@ without opening an editor.
 The pane's **Load** and **Execute** columns describe the catalogue entry rather
 than the editor's interpretation of the bytes. Select either value to review
 and, on writable media, change both words through the guarded metadata dialog.
-See the [catalogue metadata guide](FILE-METADATA-GUIDE.md) before changing an
+See the [catalogue metadata guide](file-metadata.md) before changing an
 entry whose original values are unknown.
 
 Content detection uses evidence in this order:

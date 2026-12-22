@@ -177,7 +177,7 @@ be run. Staged discs are written into a drawer on the target image rather than
 into a directory on the computer running the workbench, so the install can be
 finished inside the emulator or on the real machine, with the discs already
 there. LHA archives are read in-tree, without an external decompressor.
-[docs/INSTALL-GUIDE.md](docs/INSTALL-GUIDE.md) covers every method and is
+[docs/install.md](docs/install.md) covers every method and is
 explicit about which parts cannot be automated.
 
 ### Known limits of this build
@@ -221,7 +221,7 @@ These are stated here rather than discovered later:
 - IPF images. Read when the SPS decoder library (`libcapsimage`) is
   installed, and refused with a plain explanation when it is not. That library
   is source-available under a non-commercial licence, so it is not bundled;
-  [docs/IPF-GUIDE.md](docs/IPF-GUIDE.md) covers building it, where the
+  [docs/ipf.md](docs/ipf.md) covers building it, where the
   workbench looks for it, and what an IPF can and cannot become.
 - Firmware. No Kickstart ROM is shipped or downloaded. The emulator
   hand-off needs one you supply.
@@ -269,21 +269,21 @@ the reusable release checklist.
 - The [documentation index](docs/README.md) is the quickest route to the right
   operational, media, editor, ROM, firmware or release reference.
 - This README is the complete product, workflow and format guide.
-- The [ROM image handbook](docs/ROM-GUIDE.md) is the deeper technical reference
+- The [ROM image handbook](docs/rom.md) is the deeper technical reference
   for bank layouts, decoded structures, ROM Workbench, patches and programmers.
-- The [file editor and code analysis handbook](docs/FILE-EDITOR-GUIDE.md) covers
+- The [file editor and code analysis handbook](docs/file-editor.md) covers
   content detection, BASIC and script editing, source transformations,
   disassembly projects, archives, synchronized bytes and emulator hand-off.
 - The [installation guide](docs/INSTALLATION.md) covers Docker, Debian packages,
   Raspberry Pi builds, updates, retained sessions and common failures.
 - The [Linux desktop guide](docs/LINUX-DESKTOP.md) covers the GTK application,
   native file handling, XDG storage and emulator configuration.
-- The [physical floppy guide](docs/PHYSICAL-FLOPPY-GUIDE.md) covers optional
+- The [physical floppy guide](docs/physical-floppy.md) covers optional
   Greaseweazle setup, supported images, verification and safe cancellation.
 - The [platform contract](docs/PLATFORM-CONTRACT.md) defines the mandatory
   parity boundary between browser and native hosts.
-- The [headless CLI guide](docs/CLI-GUIDE.md) covers automation, stable JSON results, dry-runs and deterministic recipes.
-- The [private collection guide](docs/COLLECTION-GUIDE.md) covers web and Linux
+- The [headless CLI guide](docs/cli.md) covers automation, stable JSON results, dry-runs and deterministic recipes.
+- The [private collection guide](docs/collection.md) covers web and Linux
   desktop indexing, stale revisions, reports, backups and privacy boundaries.
 - The [cheat-candidate analysis guide](docs/CHEAT-CANDIDATES.md) covers BASIC and machine-code evidence, confidence, online references and safe emulator verification.
 - The [release checklist](docs/RELEASE-GATE.md) defines the generated-media, fault-injection, benchmark, browser and real-hardware gates.
@@ -1029,7 +1029,7 @@ instruction still opens its bytes at the matching Hex offset.
 ![Annotated 68000 disassembly with byte, instruction and comment columns](app/static/help/file-editor-disassembly.png)
 
 The complete operational and technical reference is in the
-[file editor and code analysis handbook](docs/FILE-EDITOR-GUIDE.md).
+[file editor and code analysis handbook](docs/file-editor.md).
 
 The BASIC editor accepts complete numbered lines, so you can insert a line by
 typing its number or remove it by deleting the line. Every displayed line has
@@ -1291,7 +1291,7 @@ a whole-drive package uses a root `AMIGA.HDF`; Hardfile uses the matched
 `Hardfile0/scsi0.hda` and `scsi0.geo` layout; PiStorm produces a merge tree that
 does not replace firmware or configuration; AmigaOS packages retain controller
 attachment as an explicit manual step. The complete procedure and limits are
-in the [hardware deployment guide](docs/HARDWARE-DEPLOYMENT-GUIDE.md).
+in the [hardware deployment guide](docs/hardware-deployment.md).
 
 **Find duplicates / variants** uses full SHA-256 hashes for byte-identical
 content and a conservative normalised-title comparison for likely release or
@@ -1644,7 +1644,7 @@ HDA saves continue to include the required matching GEO geometry file.
   hand.
 - Editing protection, the comment or the datestamp changes the file header in
   place and does not rewrite the file payload.
-- Read the [file metadata guide](docs/FILE-METADATA-GUIDE.md) for the
+- Read the [file metadata guide](docs/file-metadata.md) for the
   format-specific representation, `.inf` syntax, metadata priority and a
   practical verification checklist.
 
@@ -1825,7 +1825,7 @@ has been produced. This matters because an apparently normal catalogue can
 coexist with non-sector protection data that a filesystem editor cannot
 represent.
 
-See the [HFE, SCP and HxCFE guide](docs/HFE-HXC-GUIDE.md) for the complete opening,
+See the [HFE, SCP and HxCFE guide](docs/hfe-hxc.md) for the complete opening,
 creation, guarded-save, package-layout and troubleshooting procedures.
 
 ## SCP flux captures and exporting to another format
@@ -1860,7 +1860,7 @@ media has no compatible target:
 
 Other FFS geometries and Hardfile HDA/GEO pairs only offer the native sector
 export, since HxCFE has no blank flux layout for those geometries. See the
-[HFE, SCP and export guide](docs/HFE-HXC-GUIDE.md) for the complete procedure.
+[HFE, SCP and export guide](docs/hfe-hxc.md) for the complete procedure.
 
 ## Working with ROM images
 
@@ -1890,7 +1890,7 @@ A ROM describes itself in three independent ways, and all three are decoded:
 
 ![ROM bank inventory with decoded address, identity, purpose and utilisation](app/static/help/rom-pane.png)
 
-The dedicated [ROM image handbook](docs/ROM-GUIDE.md) contains the complete
+The dedicated [ROM image handbook](docs/rom.md) contains the complete
 field reference, supported layouts, Workbench instructions, physical programmer
 transform order, patch safeguards and troubleshooting guide.
 
@@ -2777,7 +2777,7 @@ Backend routes are split by responsibility:
   disc is browsed and copied from like any other container.
 - `app/ipf.py` loads the SPS decoder library when it is installed and turns the
   MFM bit cells it returns into AmigaDOS sectors; see
-  [docs/IPF-GUIDE.md](docs/IPF-GUIDE.md).
+  [docs/ipf.md](docs/ipf.md).
 - `app/emulator_config.py` builds the FS-UAE command line for the applied
   profile. No Kickstart ROM is shipped or downloaded; a profile that cannot find
   one says so rather than starting to a black screen.

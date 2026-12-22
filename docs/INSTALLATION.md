@@ -45,7 +45,7 @@ bundled.
 
 HxCFE provides HFE opening, creation and guarded saving. The executable and
 libraries are private to Amiga File Forge, so no separate host HxC package is
-required. See the [HFE, SCP and HxCFE guide](HFE-HXC-GUIDE.md) for runtime paths,
+required. See the [HFE, SCP and HxCFE guide](hfe-hxc.md) for runtime paths,
 supported HFE revisions and the verification process.
 
 To build the native package on the current machine:

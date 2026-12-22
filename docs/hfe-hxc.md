@@ -116,7 +116,7 @@ destination format supports them.
 Greaseweazle can write HFE track data to a physical floppy. Its normal sector
 read-back verification is not available for HFE, so the application reports an
 unverified write and requires the disk to be tested on suitable hardware. See
-the [physical floppy guide](PHYSICAL-FLOPPY-GUIDE.md).
+the [physical floppy guide](physical-floppy.md).
 
 ## Open an SCP flux capture
 

@@ -58,9 +58,9 @@ Use the real release value. Do not copy the example unchanged.
 - [ ] [README.md](../README.md) describes the current formats, UI and limits.
 - [ ] [Installation](INSTALLATION.md) matches the Dockerfile, Compose service,
       ports, volume and all supported host architectures.
-- [ ] [File editor guide](FILE-EDITOR-GUIDE.md) matches editor menus, save
+- [ ] [File editor guide](file-editor.md) matches editor menus, save
       semantics, analysis, emulators and read-only cases.
-- [ ] [ROM guide](ROM-GUIDE.md) matches ROM, Kickstart ROM, Workbench and programmer
+- [ ] [ROM guide](rom.md) matches ROM, Kickstart ROM, Workbench and programmer
       behaviour.
 - [ ] In-app Help uses the same menu names and workflow decisions.
 - [ ] Firmware notes contain current checksums and runtime paths.

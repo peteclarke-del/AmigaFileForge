@@ -103,7 +103,7 @@ operation is attempted rather than failing obscurely.
 Reading and writing real disks is desktop-only on every platform, because it
 needs hardware the browser cannot reach. Two adapters exist, and they are not
 equivalent. See the
-[physical floppy guide](PHYSICAL-FLOPPY-GUIDE.md) for which to choose.
+[physical floppy guide](physical-floppy.md) for which to choose.
 
 Greaseweazle works wherever its `gw` command runs, which includes all three
 platforms. The floppy-controller adapter reads `/dev/fd0` directly and is

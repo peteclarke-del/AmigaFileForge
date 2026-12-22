@@ -81,14 +81,14 @@ class DocumentationTests(unittest.TestCase):
         self.assertNotIn("maximum of three panes", combined)
 
     def test_collection_documentation_covers_both_hosts(self) -> None:
-        guide = (ROOT / "docs" / "COLLECTION-GUIDE.md").read_text(encoding="utf-8")
+        guide = (ROOT / "docs" / "collection.md").read_text(encoding="utf-8")
         help_text = (ROOT / "app" / "static" / "help.js").read_text(encoding="utf-8")
         for required in ("IndexedDB", "client-state.json", "mode `0600`"):
             self.assertIn(required, guide)
         self.assertIn("Linux desktop edition", help_text)
 
     def test_hxcfe_runtime_and_hfe_workflow_are_documented(self) -> None:
-        guide = (ROOT / "docs" / "HFE-HXC-GUIDE.md").read_text(encoding="utf-8")
+        guide = (ROOT / "docs" / "hfe-hxc.md").read_text(encoding="utf-8")
         help_text = (ROOT / "app" / "static" / "help.js").read_text(encoding="utf-8")
         # Track the packaged version rather than a fixed name, so a release
         # bump cannot leave this checking notes for an older release.

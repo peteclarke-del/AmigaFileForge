@@ -275,7 +275,7 @@ be proved lossless.
 
 HFE operations use the same bundled HxCFloppyEmulator command-line converter
 (`hxcfe`) as the graphical workbench. Docker and native release packages carry
-the executable and its libraries. See the [HFE, SCP and HxCFE guide](HFE-HXC-GUIDE.md)
+the executable and its libraries. See the [HFE, SCP and HxCFE guide](hfe-hxc.md)
 for supported layouts and the encode, decode and byte-comparison save gate.
 
 ## Safety notes

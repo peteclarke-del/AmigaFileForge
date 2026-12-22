@@ -98,5 +98,5 @@ echo "Amiga File Forge desktop is installed for this user."
 echo "Launch it from the application menu or run: $registered_launcher"
 if ! command -v gw >/dev/null 2>&1; then
     echo "Optional: install the official Greaseweazle tools to enable physical floppy writing."
-    echo "See docs/PHYSICAL-FLOPPY-GUIDE.md for setup and verification guidance."
+    echo "See docs/physical-floppy.md for setup and verification guidance."
 fi
