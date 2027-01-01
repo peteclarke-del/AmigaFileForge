@@ -43,7 +43,7 @@
   <releases>
     <release version="1.8.1" date="2027-01-01">
       <description>
-        <p>Updates the container to Python 3.15 and the bundled web server to gunicorn 27, which rejects requests with a malformed Transfer-Encoding header.</p>
+        <p>Updates the container to Python 3.15 and the bundled web server to gunicorn 27, which rejects requests with a malformed Transfer-Encoding header. The Linux packages carry Werkzeug 3.1.9.</p>
       </description>
     </release>
     <release version="1.8.0" date="2026-09-28">
