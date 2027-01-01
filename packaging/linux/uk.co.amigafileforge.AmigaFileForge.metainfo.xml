@@ -41,6 +41,11 @@
   <url type="homepage">https://github.com/peteclarke-del/AmigaFileForge</url>
   <url type="bugtracker">https://github.com/peteclarke-del/AmigaFileForge/issues</url>
   <releases>
+    <release version="1.8.1" date="2027-01-01">
+      <description>
+        <p>Updates the container to Python 3.15 and the bundled web server to gunicorn 27, which rejects requests with a malformed Transfer-Encoding header.</p>
+      </description>
+    </release>
     <release version="1.8.0" date="2026-09-28">
       <description>
         <p>Installs AmigaOS 3.5 and 3.9 from the release CD directly onto the drive, with nothing left to finish in an emulator, and applies the BoingBag update packs over the top. Protection bits are now kept exactly when files are copied between volumes.</p>
